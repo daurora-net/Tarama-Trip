@@ -34,7 +34,7 @@
 
 /* Stack the memo photo above its text on mobile. */
 @media(max-width:620px){
-  .day-aside{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+  .day-aside{display:none}
   .day-aside figure{display:block;flex:none;width:50%;height:auto;aspect-ratio:330 / 204;max-height:none;margin:0 auto}
   .day-aside img{width:100%;height:100%;object-fit:cover}
 }
