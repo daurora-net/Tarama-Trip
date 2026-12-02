@@ -85,9 +85,7 @@ document.querySelectorAll('.schedule-trigger').forEach(trigger => {
     detailContent.scrollTop = 0;
   });
 });
-for (const selector of ['.detail-close', '.detail-done']) {
-  document.querySelector(selector).addEventListener('click', () => detailDialog.close());
-}
+document.querySelector('.detail-close').addEventListener('click', () => detailDialog.close());
 detailDialog.addEventListener('click', event => {
   if (event.target !== detailDialog) return;
   const r = detailDialog.getBoundingClientRect();
